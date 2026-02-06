@@ -1,0 +1,102 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  background: #f7f4ef;
+  color: #1b1b1b;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  display: grid;
+  gap: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 0.5px;
+}
+
+.score {
+  font-size: 18px;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.game {
+  background: #fff7e6;
+  border: 2px solid #1b1b1b;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+#board {
+  width: min(90vw, 420px);
+  height: min(90vw, 420px);
+  border: 2px solid #1b1b1b;
+  background: #fff;
+}
+
+.status {
+  font-size: 14px;
+  min-height: 18px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  border: 2px solid #1b1b1b;
+  background: #f2e7d5;
+  color: #1b1b1b;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.controls {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.control-row {
+  display: flex;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .controls {
+    grid-template-columns: repeat(3, auto);
+  }
+
+  .control-row {
+    grid-column: 2 / span 1;
+  }
+}
